@@ -9,7 +9,7 @@
         "check-typings": "tsc --noEmit"
     },
     "dependencies": {
-        "dompurify": "^3.4.7",
+        "dompurify": "^3.5.0",
         "marked": "^18.0.0"
     },
     "devDependencies": {
